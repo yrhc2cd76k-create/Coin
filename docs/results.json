@@ -1,0 +1,33 @@
+{
+  "updated": "2026-12-24T23:16:17.102322+00:00",
+  "counters": {
+    "Hammer": 48,
+    "Pig": 53,
+    "Potion": 37,
+    "Diamond": 142
+  },
+  "verified_spins": 0,
+  "multiplier_results": {},
+  "videos_discovered": 0,
+  "diamond_predictions": {
+    "beta_geometric": {
+      "1": 0.0095,
+      "5": 0.0466,
+      "8": 0.0734,
+      "10": 0.0908,
+      "15": 0.1328,
+      "20": 0.1728,
+      "50": 0.3741
+    },
+    "bayesian_weibull": {
+      "1": 0.0833,
+      "5": 0.3522,
+      "8": 0.4998,
+      "10": 0.5783,
+      "15": 0.7226,
+      "20": 0.8151,
+      "50": 0.9775
+    }
+  },
+  "caution": "Model dependent; video metadata is not spin-by-spin evidence."
+}
